@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="850" height="318" preserveAspectRatio="xMinYMin meet" viewBox="0 0 850 318" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="850" height="318"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-318)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="850" height="318" rx="12" ry="12" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,97%); fill-rule: evenodd;"/>
+			<rect x="14" y="56" width="218" height="238" rx="8" ry="8" style="stroke: rgb(2%,36%,55%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="14" y="263" width="218" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,36%,55%); fill-rule: evenodd;"/>
+			<text x="26" y="273" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,546) scale(1,-1)">utilisateurs</text>
+			<rect x="15" y="239" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="23" y="246" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,492) scale(1,-1)">PK</text>
+			<text x="45" y="246" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,492) scale(1,-1)">id</text>
+			<text x="110.4592" y="246" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,492) scale(1,-1)">INT · AUTO_INCREMENT</text>
+			<text x="23" y="223" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,446) scale(1,-1)"></text>
+			<text x="45" y="223" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,446) scale(1,-1)">nom</text>
+			<text x="153.6592" y="223" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,446) scale(1,-1)">VARCHAR(255)</text>
+			<rect x="15" y="193" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="23" y="200" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,400) scale(1,-1)"></text>
+			<text x="45" y="200" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,400) scale(1,-1)">prenom</text>
+			<text x="153.6592" y="200" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,400) scale(1,-1)">VARCHAR(255)</text>
+			<text x="23" y="177" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,354) scale(1,-1)">UQ</text>
+			<text x="45" y="177" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,354) scale(1,-1)">email</text>
+			<text x="153.6592" y="177" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,354) scale(1,-1)">VARCHAR(255)</text>
+			<rect x="15" y="147" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="23" y="154" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,308) scale(1,-1)"></text>
+			<text x="45" y="154" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,308) scale(1,-1)">mot_de_passe</text>
+			<text x="153.6592" y="154" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,308) scale(1,-1)">VARCHAR(255)</text>
+			<text x="23" y="131" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,262) scale(1,-1)"></text>
+			<text x="45" y="131" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,262) scale(1,-1)">date_inscription</text>
+			<text x="166.9936" y="131" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,262) scale(1,-1)">TIMESTAMP</text>
+			<rect x="15" y="101" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="23" y="108" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,216) scale(1,-1)"></text>
+			<text x="45" y="108" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">role</text>
+			<text x="158.9968" y="108" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,216) scale(1,-1)">VARCHAR(50)</text>
+			<rect x="309" y="56" width="232" height="238" rx="8" ry="8" style="stroke: rgb(2%,36%,55%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="309" y="263" width="232" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,36%,55%); fill-rule: evenodd;"/>
+			<text x="321" y="273" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,546) scale(1,-1)">emprunts</text>
+			<rect x="310" y="239" width="230" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="318" y="246" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,492) scale(1,-1)">PK</text>
+			<text x="340" y="246" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,492) scale(1,-1)">id_emprunt</text>
+			<text x="419.4592" y="246" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,492) scale(1,-1)">INT · AUTO_INCREMENT</text>
+			<text x="318" y="223" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,446) scale(1,-1)">FK</text>
+			<text x="340" y="223" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,446) scale(1,-1)">id_utilisateur</text>
+			<text x="516.5344" y="223" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,446) scale(1,-1)">INT</text>
+			<rect x="310" y="193" width="230" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="318" y="200" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,400) scale(1,-1)">FK</text>
+			<text x="340" y="200" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,400) scale(1,-1)">id_livre</text>
+			<text x="516.5344" y="200" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,400) scale(1,-1)">INT</text>
+			<text x="318" y="177" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,354) scale(1,-1)"></text>
+			<text x="340" y="177" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,354) scale(1,-1)">date_emprunt</text>
+			<text x="506.3968" y="177" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,354) scale(1,-1)">DATE</text>
+			<rect x="310" y="147" width="230" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="318" y="154" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,308) scale(1,-1)"></text>
+			<text x="340" y="154" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,308) scale(1,-1)">date_retour_prevue</text>
+			<text x="506.3968" y="154" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,308) scale(1,-1)">DATE</text>
+			<text x="318" y="131" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,262) scale(1,-1)"></text>
+			<text x="340" y="131" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,262) scale(1,-1)">date_retour_effective</text>
+			<text x="473.8528" y="131" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,262) scale(1,-1)">DATE · NULL</text>
+			<rect x="310" y="101" width="230" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="318" y="108" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,216) scale(1,-1)">UQ</text>
+			<text x="340" y="108" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">livre_actif</text>
+			<text x="478.6432" y="108" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,216) scale(1,-1)">INT · généré</text>
+			<rect x="618" y="56" width="218" height="238" rx="8" ry="8" style="stroke: rgb(2%,36%,55%); stroke-linecap: butt; stroke-width: 0.7; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="618" y="263" width="218" height="31" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(2%,36%,55%); fill-rule: evenodd;"/>
+			<text x="630" y="273" style="font-family: Helvetica-Bold; font-size: 16px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,546) scale(1,-1)">livres</text>
+			<rect x="619" y="239" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="627" y="246" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,492) scale(1,-1)">PK</text>
+			<text x="649" y="246" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,492) scale(1,-1)">id</text>
+			<text x="714.4592" y="246" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,492) scale(1,-1)">INT · AUTO_INCREMENT</text>
+			<text x="627" y="223" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,446) scale(1,-1)"></text>
+			<text x="649" y="223" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,446) scale(1,-1)">titre</text>
+			<text x="757.6592" y="223" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,446) scale(1,-1)">VARCHAR(255)</text>
+			<rect x="619" y="193" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="627" y="200" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,400) scale(1,-1)"></text>
+			<text x="649" y="200" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,400) scale(1,-1)">auteur</text>
+			<text x="757.6592" y="200" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,400) scale(1,-1)">VARCHAR(255)</text>
+			<text x="627" y="177" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,354) scale(1,-1)"></text>
+			<text x="649" y="177" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,354) scale(1,-1)">date_publication</text>
+			<text x="801.3968" y="177" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,354) scale(1,-1)">DATE</text>
+			<rect x="619" y="147" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="627" y="154" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,308) scale(1,-1)"></text>
+			<text x="649" y="154" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,308) scale(1,-1)">isbn</text>
+			<text x="762.9968" y="154" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,308) scale(1,-1)">VARCHAR(13)</text>
+			<text x="627" y="131" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,262) scale(1,-1)"></text>
+			<text x="649" y="131" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,262) scale(1,-1)">description</text>
+			<text x="802.4624" y="131" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,262) scale(1,-1)">TEXT</text>
+			<rect x="619" y="101" width="216" height="21" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(97%,98%,99%); fill-rule: evenodd;"/>
+			<text x="627" y="108" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,216) scale(1,-1)"></text>
+			<text x="649" y="108" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,216) scale(1,-1)">statut</text>
+			<text x="798.7376" y="108" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,216) scale(1,-1)">ENUM</text>
+			<text x="627" y="85" style="font-family: Helvetica-Bold; font-size: 9px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,170) scale(1,-1)"></text>
+			<text x="649" y="85" style="font-family: Helvetica; font-size: 10.4px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,170) scale(1,-1)">photo_url</text>
+			<text x="757.6592" y="85" style="font-family: Helvetica; font-size: 9.6px;fill: rgb(26%,36%,41%); stroke:none;" transform="translate(0,170) scale(1,-1)">VARCHAR(255)</text>
+			<path d="M 232,169 L 309,169 Z" style="stroke: rgb(2%,36%,55%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="246.22" y="179" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,358) scale(1,-1)">1</text>
+			<text x="282.83" y="179" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,358) scale(1,-1)">0..N</text>
+			<path d="M 541,169 L 618,169 Z" style="stroke: rgb(2%,36%,55%); stroke-linecap: butt; stroke-width: 1.6;"/>
+			<text x="548.83" y="179" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,358) scale(1,-1)">0..N</text>
+			<text x="598.22" y="179" style="font-family: Helvetica-Bold; font-size: 10px;fill: rgb(2%,36%,55%); stroke:none;" transform="translate(0,358) scale(1,-1)">1</text>
+			<text x="14" y="36" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,72) scale(1,-1)">PK = clé primaire    ·    FK = clé étrangère    ·    UQ = unique</text>
+			<text x="14" y="18" style="font-family: Helvetica; font-size: 11px;fill: rgb(9%,15%,20%); stroke:none;" transform="translate(0,36) scale(1,-1)">FK : emprunts.id_utilisateur → utilisateurs.id    ·    emprunts.id_livre → livres.id</text>
+		</g>
+	</g>
+</svg>

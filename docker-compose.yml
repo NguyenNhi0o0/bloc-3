@@ -1,0 +1,22 @@
+services:
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+      MYSQL_DATABASE: library
+      MYSQL_USER: library_app
+      MYSQL_PASSWORD: ${DB_PASSWORD:?Set DB_PASSWORD in .env}
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 --silent"]
+      interval: 3s
+      timeout: 2s
+      retries: 20
+    ports:
+      - "127.0.0.1:${DB_PORT:-33318}:3306"
+    volumes:
+      - library-db:/var/lib/mysql
+      - ./config/library.sql:/docker-entrypoint-initdb.d/01-library.sql:ro
+      - ./config/002-emprunts.sql:/docker-entrypoint-initdb.d/02-emprunts.sql:ro
+      - ./config/003-privileges.sql:/docker-entrypoint-initdb.d/03-privileges.sql:ro
+volumes:
+  library-db:

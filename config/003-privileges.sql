@@ -1,0 +1,2 @@
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'library_app'@'%';
+GRANT SELECT, INSERT, UPDATE, DELETE ON library.* TO 'library_app'@'%';
