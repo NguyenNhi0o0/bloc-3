@@ -35,3 +35,6 @@ Docker exécute les trois scripts SQL au premier démarrage sur un volume neuf. 
 Les dates civiles utilisent Europe/Paris. La date prévue doit appartenir à l’intervalle aujourd’hui–J+30 inclus. Une échéance choisie dépassée est affichée séparément. Le rappel automatique apparaît dans **Mes emprunts** à partir de J+31 pour un emprunt ouvert. Le serveur calcule ces indicateurs lors de la lecture du compte.
 
 Le verrou sur la ligne livre sérialise les écritures concurrentes. L’index unique du livre actif fournit une seconde garantie. Les clés étrangères préservent les références de l’historique.
+
+# Mon git hub
+https://github.com/NguyenNhi0o0/bloc-3
